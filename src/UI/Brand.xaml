@@ -1,0 +1,5 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Product artwork (transparent PNGs, also embedded as resources). -->
+    <BitmapImage x:Key="LogoImage" UriSource="pack://application:,,,/Assets/logo.png" CacheOption="OnLoad"/>
+</ResourceDictionary>

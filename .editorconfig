@@ -1,0 +1,10 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{cs,xaml,csproj,ps1,iss,yml}]
+# keep these ASCII-only: use \uXXXX escapes in C# and &#xXXXX; in XAML (tools/check_encoding.py enforces it)
+charset = utf-8

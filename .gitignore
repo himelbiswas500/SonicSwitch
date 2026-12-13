@@ -1,0 +1,14 @@
+# build output
+bin/
+obj/
+dist/
+exe/
+
+# IDE / user files
+.vs/
+.idea/
+*.user
+*.suo
+
+# test output
+TestResults/
